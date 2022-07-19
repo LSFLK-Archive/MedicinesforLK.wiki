@@ -11,6 +11,10 @@ Are you a new volunteer? Here are some useful links you can use:
 **Mailing List Email**
 * [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
 
+**Slack Channel**
+ #lsfmedicines-redcross. 
+Channel ID: C03Q5T39L4C
+
 **Testing Links**
 * https://donor-portal-medicinesfor-lk.vercel.app/
 * https://admin-portal-medicinesfor-lk.vercel.app/
