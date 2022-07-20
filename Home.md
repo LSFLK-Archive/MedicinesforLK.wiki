@@ -1,23 +1,43 @@
-Welcome to the MedicinesforLK wiki!
+# Welcome to the MedicinesforLK wiki!
 
 Are you a new volunteer? Here are some useful links you can use:
 
-**Repos:**
+## **Repos:**
 * https://github.com/LSFLK/MedicinesforLK/
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
 
-
-**Mailing List Email**
+## **Mailing List Email**
 * [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
 
-**Slack Channel**
+## **Slack Channel**
 * #lsfmedicines-redcross. 
 * Channel ID: C03Q5T39L4C
 
-**Testing Links**
+## **Testing Links**
 * https://donor-portal-medicinesfor-lk.vercel.app/
 * https://admin-portal-medicinesfor-lk.vercel.app/
 
-**[Scrum Meeting Notes]**(https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
+* [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
 
+
+**Steps to obtain the Needs and Supplier Quotation CSV files. **
+
+       **Needs CSV** 
+       Enter data into the Raw Needs tab, which automatically updates the Master Needs tab. 
+       Down the Master Needs .csv file
+
+       **Supplier Quotation CSV**
+       Download the Quotation Request tab as a .xls file (spreadsheet), and ask the Supplier to fill this in. 
+       Copy and Paste from the spreadsheet into the Supply Quotation tab. 
+       Download the Supply Quotation tab data as a .csv file 
+
+## Scrum Meeting Notes
+* https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
+
+## Documentation 
+
+### Frontend
+* UI Wireframes: https://balsamiq.cloud/slsotyk/pjxoj7v/r1E45 
+* UI Assets, Designs, Logos: https://drive.google.com/drive/folders/162mpNHFK5eTyZjRhIeVUwGQPDPMxtCdS 
+* v2.0 Web Content (https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
