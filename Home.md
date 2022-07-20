@@ -47,4 +47,4 @@ Are you a new volunteer? Here are some useful links you can use:
 ### Backend
 * [API Documentatation ](https://docs.google.com/document/d/1Iz-QWiIz6OM3qYV5l49al64AU5W9FGmyVBbhrd2ZTaQ/edit)
 * [Database Schema](https://github.com/LSFLK/MedicinesforLK-AdminAPI/blob/0fd7487851fb34e384f371e857b2689ce9573ffa/mysql-scripts/creation-ddl.sql )
-* [Initial Technical Diagrams ](https://www.spec.online/) > Project Shakthi
+* [Initial Technical Diagrams ](https://www.spec.online/) > Project Shakthi (no longer updated, used).
