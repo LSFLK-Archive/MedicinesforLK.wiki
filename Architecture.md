@@ -1,26 +1,26 @@
-**High-Level Architecture of the Elixir System**
+## Overview
+
+## High-Level Architecture of the Elixir System
 
 
 
-
-
-**Architecture Block Diagram**
-
-
-
-<Explanation>
-
-
-**Deployment Diagram**
-
+## Architecture Block Diagram
 
 
 
 <Explanation>
 
-**Technical Specification**
 
-**Overview**
+## Deployment Diagram
+
+
+
+
+<Explanation>
+
+## Technical Specification
+
+## Overview
 * The Elixir System comprised the following components.
 1. Donor Portal
 2. Admin Portal
