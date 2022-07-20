@@ -11,7 +11,7 @@ Are you a new volunteer? Here are some useful links you can use:
 * [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
 
 ## **Slack Channel**
-* #lsfmedicines-redcross. 
+* #lsfmedicines-redcross
 * Channel ID: C03Q5T39L4C
 
 ## **Testing Links**
