@@ -18,6 +18,7 @@ Are you a new volunteer? Here are some useful links you can use:
 * https://donor-portal-medicinesfor-lk.vercel.app/
 * https://admin-portal-medicinesfor-lk.vercel.app/
 
+
 * [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
 
 
@@ -34,6 +35,7 @@ Are you a new volunteer? Here are some useful links you can use:
 
 ## Scrum Meeting Notes
 * https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
+* [Launch Timeline](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
 
 ## Documentation 
 
@@ -41,3 +43,8 @@ Are you a new volunteer? Here are some useful links you can use:
 * UI Wireframes: https://balsamiq.cloud/slsotyk/pjxoj7v/r1E45 
 * UI Assets, Designs, Logos: https://drive.google.com/drive/folders/162mpNHFK5eTyZjRhIeVUwGQPDPMxtCdS 
 * v2.0 Web Content (https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
+
+### Backend
+* [API Documentatation ](https://docs.google.com/document/d/1Iz-QWiIz6OM3qYV5l49al64AU5W9FGmyVBbhrd2ZTaQ/edit)
+* [Database Schema](https://github.com/LSFLK/MedicinesforLK-AdminAPI/blob/0fd7487851fb34e384f371e857b2689ce9573ffa/mysql-scripts/creation-ddl.sql )
+* [Initial Technical Diagrams ](https://www.spec.online/) > Project Shakthi
