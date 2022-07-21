@@ -15,12 +15,13 @@ Senior Resources
 - Samisa 
 - Srinath 
 
-### Mailing List (copy mailing list on all mails)
-* [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
-
 ### Slack channel
 * #lsfmedicines-redcross
 * Channel ID: C03Q5T39L4C
+
+### Mailing List (copy mailing list on all mails)
+* [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
+
 
 
 ## **Repos:**
