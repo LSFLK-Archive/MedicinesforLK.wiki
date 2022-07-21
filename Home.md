@@ -80,12 +80,16 @@ Senior Resources
 
 ## Documentation 
 
-### Frontend
+### Frontend (React.js)
 * [UI Wireframes](https://balsamiq.cloud/slsotyk/pjxoj7v/r1E45 ) 
 * [UI Assets, Designs, Logos ](https://drive.google.com/drive/folders/162mpNHFK5eTyZjRhIeVUwGQPDPMxtCdS )
 * [v2.0 Web Content ](https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
 
-### Backend
+### Backend (Ballerina, WSO2 Choreo) 
 * [API Documentatation ](https://docs.google.com/document/d/1Iz-QWiIz6OM3qYV5l49al64AU5W9FGmyVBbhrd2ZTaQ/edit)
 * [Database Schema](https://github.com/LSFLK/MedicinesforLK-AdminAPI/blob/0fd7487851fb34e384f371e857b2689ce9573ffa/mysql-scripts/creation-ddl.sql )
 * [Initial Technical Diagrams ](https://www.spec.online/) > Project Shakthi (no longer updated, used).
+
+Other technologies:
+* WSO2 Asgardeo for authentication
+* Vercel for hosting/deployment
