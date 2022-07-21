@@ -7,10 +7,12 @@ Are you a new volunteer? Here are some useful links you can use:
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
 
-## **Mailing List Email**
+## **Communications**
+
+### Mailing List (copy mailing list on all mails)
 * [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
 
-## **Slack Channel**
+### Slack channel
 * #lsfmedicines-redcross
 * Channel ID: C03Q5T39L4C
 
