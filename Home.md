@@ -1,6 +1,16 @@
-# Welcome to the MedicinesforLK wiki!
+# Volunteer Onboarding 
 
-Are you a new volunteer? Here are some useful links you can use:
+Welcome to the MedicinesforLK wiki!
+Are you a new volunteer? Here are some useful links you can use to familiarize yourself with the project and start contributing right away:
+
+Leads:
+- Jayasanka (FE/BE) +94 77 654 9967
+- Nipuna Marcus (FE/Devops) +94 71 366 7906
+
+Senior Resources
+- Anupama (BE) +94 71 827 3979
+- Samisa 
+- Srinath 
 
 ## **Repos:**
 * https://github.com/LSFLK/MedicinesforLK/
@@ -28,7 +38,7 @@ Are you a new volunteer? Here are some useful links you can use:
 
        **Needs CSV** 
        Enter data into the Raw Needs tab, which automatically updates the Master Needs tab. 
-       Down the Master Needs .csv file
+       Download the Master Needs .csv file
 
        **Supplier Quotation CSV**
        Download the Quotation Request tab as a .xls file (spreadsheet), and ask the Supplier to fill this in. 
@@ -37,6 +47,7 @@ Are you a new volunteer? Here are some useful links you can use:
 
 ## Scrum Meeting Notes
 * https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
+
 * [Launch Timeline](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
 
 ## Documentation 
