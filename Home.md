@@ -27,7 +27,7 @@ Senior Resources
 
 
 ## **Repos:**
-* https://github.com/LSFLK/MedicinesforLK/ (We only log issues here)
+* https://github.com/LSFLK/MedicinesforLK/ (We log issues/bugs ONLY in this repo)
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
 
@@ -50,6 +50,9 @@ Senior Resources
        Copy and Paste from the spreadsheet into the Supply Quotation tab. 
        Download the Supply Quotation tab data as a .csv file 
 
+* To get login credentials, please contact Nipuna Marcus who will help you with this. 
+
+
 ## Scrum Meeting Notes
 * https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
 
@@ -60,6 +63,7 @@ Senior Resources
   
 
 * [Launch Timeline](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
+
 
 ## Documentation 
 
