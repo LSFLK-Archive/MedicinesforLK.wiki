@@ -10,7 +10,8 @@ Are you a new volunteer? Here are some useful links you can use to familiarize y
 
 _* Please edit this section as required_
 
-_* Please check the Onboarding checklist_
+_* Please check the [Volunteer Onboarding Checklist ](https://github.com/LSFLK/MedicinesforLK/wiki/Volunteer-Onboarding-Checklist)_
+
 
 
 ## **Communications**
