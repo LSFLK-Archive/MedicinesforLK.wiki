@@ -3,6 +3,9 @@
 Welcome to the MedicinesforLK wiki!
 Are you a new volunteer? Here are some useful links you can use to familiarize yourself with the project and start contributing right away:
 
+
+## **Communications**
+
 Leads:
 - Jayasanka (FE/BE) +94 77 654 9967
 - Nipuna Marcus (FE/Devops) +94 71 366 7906
@@ -12,19 +15,18 @@ Senior Resources
 - Samisa 
 - Srinath 
 
-## **Repos:**
-* https://github.com/LSFLK/MedicinesforLK/
-* https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
-* https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
-
-## **Communications**
-
 ### Mailing List (copy mailing list on all mails)
 * [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
 
 ### Slack channel
 * #lsfmedicines-redcross
 * Channel ID: C03Q5T39L4C
+
+
+## **Repos:**
+* https://github.com/LSFLK/MedicinesforLK/
+* https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
+* https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
 
 ## **Testing Links**
 * https://donor-portal-medicinesfor-lk.vercel.app/
