@@ -62,13 +62,13 @@ Senior Resources
 ## Scrum Meeting Notes
 * https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
 
-* High level internal timelines:
-  Finish high pri issues by Thursday 21 July
-  Finish Website/donor portal UI revisions by Sunday 24 July 
-  Prepare production environment for Red Cross (real, historical data entry) users by Monday 25 July 
+### High level internal timelines:
+* Finish high pri issues by Thursday 21 July
+* Finish Website/donor portal UI revisions by Sunday 24 July 
+* Prepare production environment for Red Cross (real, historical data entry) users by Monday 25 July 
   
 
-* [Launch Timeline](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
+[Overall Project Timelines](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
 
 
 ## Documentation 
