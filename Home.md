@@ -5,7 +5,13 @@ Welcome to the MedicinesforLK wiki!
 Are you a new volunteer? Here are some useful links you can use to familiarize yourself with the project and start contributing right away:
 
 
-_Note to volunteer team: Please edit this section as required_
+
+### _Notes to volunteer team:_
+
+_* Please edit this section as required_
+
+_* Please check the Onboarding checklist_
+
 
 ## **Communications**
 
