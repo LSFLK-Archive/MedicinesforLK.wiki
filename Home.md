@@ -9,6 +9,16 @@ _Note to volunteer team: Please edit this section as required_
 
 ## **Communications**
 
+### Slack channel
+* #lsfmedicines-redcross
+* Channel ID: C03Q5T39L4C
+
+### Mailing List (copy mailing list on all mails)
+* [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
+
+
+## **Volunteers**
+
 Leads:
 - Jayasanka (FE/BE) +94 77 654 9967
 - Nipuna Marcus (FE/Devops) +94 71 366 7906
@@ -18,12 +28,7 @@ Senior Resources
 - Samisa 
 - Srinath 
 
-### Slack channel
-* #lsfmedicines-redcross
-* Channel ID: C03Q5T39L4C
-
-### Mailing List (copy mailing list on all mails)
-* [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
+[List of Volunteers](https://docs.google.com/spreadsheets/d/1qkSjak9Ul4HiBJ2rGx5OimvoI9SVPvCSugCjOSDxe-8/edit#gid=1885991677)
 
 
 ## **Repos:**
