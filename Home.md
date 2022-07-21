@@ -10,6 +10,7 @@ _Note to volunteer team: Please edit this section as required_
 ## **Communications**
 
 ### Slack channel
+* https://opensourcelk.slack.com/archives/C03Q5T39L4C
 * #lsfmedicines-redcross
 * Channel ID: C03Q5T39L4C
 
