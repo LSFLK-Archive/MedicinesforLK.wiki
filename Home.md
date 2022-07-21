@@ -21,11 +21,11 @@ _Note to volunteer team: Please edit this section as required_
 ## **Volunteers**
 
 Leads:
-- Jayasanka (FE/BE) +94 77 654 9967
-- Nipuna Marcus (FE/Devops) +94 71 366 7906
+- Jayasanka (FE/BE) 
+- Nipuna Marcus (FE/Devops) 
 
 Senior Resources
-- Anupama (BE) +94 71 827 3979
+- Anupama (BE) 
 - Samisa 
 - Srinath 
 
