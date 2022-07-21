@@ -68,9 +68,9 @@ Senior Resources
 ## Documentation 
 
 ### Frontend
-* UI Wireframes: https://balsamiq.cloud/slsotyk/pjxoj7v/r1E45 
-* UI Assets, Designs, Logos: https://drive.google.com/drive/folders/162mpNHFK5eTyZjRhIeVUwGQPDPMxtCdS 
-* v2.0 Web Content (https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
+* [UI Wireframes](https://balsamiq.cloud/slsotyk/pjxoj7v/r1E45 ) 
+* [UI Assets, Designs, Logos ](https://drive.google.com/drive/folders/162mpNHFK5eTyZjRhIeVUwGQPDPMxtCdS )
+* [v2.0 Web Content ](https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
 
 ### Backend
 * [API Documentatation ](https://docs.google.com/document/d/1Iz-QWiIz6OM3qYV5l49al64AU5W9FGmyVBbhrd2ZTaQ/edit)
