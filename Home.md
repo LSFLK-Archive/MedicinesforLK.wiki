@@ -51,7 +51,11 @@ Senior Resources
 
 ## **Testing Links**
 * https://donor-portal-medicinesfor-lk.vercel.app/
+
+
 * https://admin-portal-medicinesfor-lk.vercel.app/
+    * Username: nipunamarcus2@gmail.com
+    * Password: liveSession10
 
 
 * [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
