@@ -44,6 +44,11 @@ Senior Resources
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
 
+## **Issues:**
+* Issues are logged only in the https://github.com/LSFLK/MedicinesforLK/ repo. 
+* Newcomers: look for the 'good first issue' label, or find an unassigned issue, and request permission to work on this issue by typing in the comments box. A member of the team will respond and assign you to the issue. 
+* Volunteers who have contributed for multiple cycles: Please self-assign to issues. 
+
 ## **Testing Links**
 * https://donor-portal-medicinesfor-lk.vercel.app/
 * https://admin-portal-medicinesfor-lk.vercel.app/
