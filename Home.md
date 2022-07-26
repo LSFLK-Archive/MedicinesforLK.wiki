@@ -44,6 +44,14 @@ Senior Resources
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
 
+FAQs
+* You don't need to set up the backend for FE work. We're using a hosted backend.
+
+* For frontends, You should change sign-in redirection URLs on `src/config.json` file on both react apps. Change line 4 and 5 it as follows:
+> "signInRedirectURL": "http://localhost:3000/",
+
+> "signOutRedirectURL": "http://localhost:3000/",
+
 ## **Issues:**
 * Issues are logged only in the https://github.com/LSFLK/MedicinesforLK/ repo. 
 * Newcomers: look for the 'good first issue' label, or find an unassigned issue, and request permission to work on this issue by typing in the comments box. A member of the team will respond and assign you to the issue. 
