@@ -66,7 +66,7 @@ FAQs
     * Password: liveSession10
 
 
-* [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/document/d/1-98fsyIGYGVjvTyV_C6IdrylLOXidWPfMr-Kg4hOxvA/edit)
+* [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/spreadsheets/d/1qRcb_oSRGlNrPL9UsHbeQ1dDkSLWlTtE80m374fQZLg/edit?pli=1#gid=1768314824)
 
 
 **Steps to obtain the Needs and Supplier Quotation CSV files. **
