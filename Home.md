@@ -13,7 +13,6 @@ _* Please edit this section as required_
 _* Please check the [Volunteer Onboarding Checklist ](https://github.com/LSFLK/MedicinesforLK/wiki/Volunteer-Onboarding-Checklist)_
 
 
-
 ## **Communications**
 
 ### Slack channel
@@ -52,6 +51,10 @@ FAQs
 
 > "signOutRedirectURL": "http://localhost:3000/",
 
+## **Production Environment:**
+* https://admin.elixir.redcross.lk/
+* https://elixir.redcross.lk/
+
 ## **Issues:**
 * Issues are logged only in the https://github.com/LSFLK/MedicinesforLK/ repo. 
 * Newcomers: look for the 'good first issue' label, or find an unassigned issue, and request permission to work on this issue by typing in the comments box. A member of the team will respond and assign you to the issue. 
@@ -59,12 +62,9 @@ FAQs
 
 ## **Testing Links**
 * https://donor-portal-medicinesfor-lk.vercel.app/
-
-
 * https://admin-portal-medicinesfor-lk.vercel.app/
     * Username: nipunamarcus2@gmail.com
     * Password: liveSession10
-
 
 * [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/spreadsheets/d/1qRcb_oSRGlNrPL9UsHbeQ1dDkSLWlTtE80m374fQZLg/edit?pli=1#gid=1768314824)
 
