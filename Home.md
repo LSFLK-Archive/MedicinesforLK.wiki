@@ -1,3 +1,9 @@
+# Introduction 
+ELIXIR is a platform designed to address a shortage of medical supplies in hospitals in Sri Lanka caused by the 2022 economic crisis. The platform is operated by a network of volunteers and professionals supporting the Sri Lanka Red Cross to help improve the efficacy of donations. 
+The software that enables this platform is designed and developed by a team of volunteers, managed with the help and guidance of the Lanka Software Foundation (LSF). 
+The software is open source with [ASL 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). We invite all interested developers to join the community and contribute. 
+
+
 # Volunteer Onboarding 
 
 Welcome to the MedicinesforLK wiki!
