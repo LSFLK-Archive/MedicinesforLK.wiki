@@ -3,6 +3,23 @@ ELIXIR is a platform designed to address a shortage of medical supplies in hospi
 The software that enables this platform is designed and developed by a team of volunteers, managed with the help and guidance of the Lanka Software Foundation (LSF). 
 The software is open source with [ASL 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). We invite all interested developers to join the community and contribute. 
 
+## Technologies Used
+The software system has an API-driven architecture. 
+The back-end services are implemented using [Ballerina open-source programming language.](https://ballerina.io/). 
+The APIs are deployed and managed using the [WSO2 Chero platform](https://wso2.com/choreo/). 
+The platform security and authentication are based on [WSO2 Asgardeo platform]( https://wso2.com/asgardeo/).
+Front-end applications are built using [React](https://reactjs.org/).
+The database is MySQL. 
+
+## Architecture Overview
+ELIXIR software platform uses a relational database for data persistence. 
+The database is wrapped in a couple of Ballerina data services. These services are exposed as APIs to the front-end. There are two APIs 
+* Admin API 
+* Donor API 
+The front-end also consists of two Web-based applications. For donors, there is a Donor Portal. And for the administration of the system, there is an Admin Portal. 
+Both the systems are authenticated with WSO2 Asgardeo authentication. To access the portals, you must have user accounts in the Asgardeo user store. The system administrators need to add you to relevant user groups and authorize your Asgardeo account to access the portals. 
+
+The architecture is detailed on the [architecture page](https://github.com/LSFLK/MedicinesforLK/wiki/Architecture).
 
 # Volunteer Onboarding 
 
