@@ -26,14 +26,9 @@ Are you a new volunteer?
 Here are some useful tips and links you can use to familiarize yourself with the project and start contributing right away:
 
 ### _Notes to volunteer team:_
-
-_* Please edit this section as required_
-
 _* Please check the [Volunteer Onboarding Checklist ](https://github.com/LSFLK/MedicinesforLK/wiki/Volunteer-Onboarding-Checklist)_
 
-
 ## **Communications**
-
 ### Slack channel
 * https://opensourcelk.slack.com/archives/C03Q5T39L4C
 * #lsfmedicines-redcross
@@ -41,7 +36,6 @@ _* Please check the [Volunteer Onboarding Checklist ](https://github.com/LSFLK/M
 
 ### Mailing List (copy mailing list on all mails)
 * [lsf-medicines-for-sl@opensource.lk](mailto:lsf-medicines-for-sl@opensource.lk)
-
 
 ## **Volunteers**
 
@@ -58,9 +52,17 @@ Senior Resources
 
 
 ## **Repos:**
-* https://github.com/LSFLK/MedicinesforLK/ (We log issues/bugs ONLY in this repo)
+The software platform code is organized into three repos listed below. 
+
+* https://github.com/LSFLK/MedicinesforLK/ 
+** **Important Note**: We log all front-end and back-end issues/bugs ONLY in this repo. This is done to help ensure smooth communication and collaboration within the team. 
+** This repo has the code for the front-end applications 
+** Both the Donor Portal and Admin Portal reside here. 
+** Please have a look at the repo README for more details. 
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
+** This repo consists of the code for the back-end Donor API 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
+** This repo consists of the code for the back-end Admin API 
 
 FAQs
 * You don't need to set up the backend for FE work. We're using a hosted backend.
