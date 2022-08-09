@@ -55,14 +55,14 @@ Senior Resources
 The software platform code is organized into three repos listed below. 
 
 * https://github.com/LSFLK/MedicinesforLK/ 
-  * **Important Note**: We log all front-end and back-end issues/bugs ONLY in this repo. This is done to help ensure smooth communication and collaboration within the team. 
-  * This repo has the code for the front-end applications 
-** Both the Donor Portal and Admin Portal reside here. 
-** Please have a look at the repo README for more details. 
+    * **Important Note**: We log all front-end and back-end issues/bugs ONLY in this repo. This is done to help ensure smooth communication and collaboration within the team. 
+    * This repo has the code for the front-end applications 
+    * Both the Donor Portal and Admin Portal reside here. 
+    * Please have a look at the repo README for more details. 
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
-** This repo consists of the code for the back-end Donor API 
+    * This repo consists of the code for the back-end Donor API 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
-** This repo consists of the code for the back-end Admin API 
+    * This repo consists of the code for the back-end Admin API 
 
 FAQs
 * You don't need to set up the backend for FE work. We're using a hosted backend.
