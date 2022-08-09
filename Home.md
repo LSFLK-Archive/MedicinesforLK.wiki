@@ -1,12 +1,12 @@
 # Introduction 
 ELIXIR is a platform designed to address a shortage of medical supplies in hospitals in Sri Lanka caused by the 2022 economic crisis. The platform is operated by a network of volunteers and professionals supporting the Sri Lanka Red Cross to help improve the efficacy of donations. 
 The software that enables this platform is designed and developed by a team of volunteers, managed with the help and guidance of the Lanka Software Foundation (LSF). 
-The software is open source with [ASL 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). We invite all interested developers to join the community and contribute. 
+The software is open source with an [ASL 2.0 License](https://www.apache.org/licenses/LICENSE-2.0). We invite all interested developers to join the community and contribute. 
 
 ## Technologies Used
 The software system has an API-driven architecture. 
 The back-end services are implemented using [Ballerina open-source programming language.](https://ballerina.io/). 
-The APIs are deployed and managed using the [WSO2 Chero platform](https://wso2.com/choreo/). 
+The APIs are deployed and managed using the [WSO2 Choreo platform](https://wso2.com/choreo/). 
 The platform security and authentication are based on [WSO2 Asgardeo platform]( https://wso2.com/asgardeo/).
 Front-end applications are built using [React](https://reactjs.org/).
 The database is MySQL. 
@@ -41,13 +41,20 @@ _* Please check the [Volunteer Onboarding Checklist ](https://github.com/LSFLK/M
 ## **Volunteers**
 
 Leads:
-- Jayasanka (FE/BE) 
+- Jayasanka (FE/Admin Portal) 
+- Dinuka (FE/Website)
+- Anjula (FE/Donor Portal)
 - Nipuna Marcus (FE/Devops) 
+- Manu (BE)
+- Amila (BE)
+- Anupama (BE)
 
 Senior Resources
-- Anupama (BE) 
+- Arosha
 - Samisa 
 - Srinath 
+- Sanjiva 
+
 
 [List of Volunteers](https://docs.google.com/spreadsheets/d/1qkSjak9Ul4HiBJ2rGx5OimvoI9SVPvCSugCjOSDxe-8/edit#gid=1885991677)
 
@@ -77,7 +84,7 @@ The software platform code is organized into three repos listed below.
 
 ## **Issues:**
 * Issues are logged only in the https://github.com/LSFLK/MedicinesforLK/ repo. 
-* Newcomers: Please look for the 'good first issue' label, or find an unassigned issue. Then, before you start working on the issue, please request the issue to be assigned to you. This can be done by adding a comment to the issue. A team member will then respond and assign you to the issue. 
+* Newcomers : Please look for the 'good first issue' label, or find an unassigned issue. You will require repo access prior to this. Please reach out to one of the FE/BE leads listed above in the Volunteers section to get access. We will need your Github profile name and the email address associated with your Git profile. 
 * Volunteers who have contributed for multiple cycles: Please self-assign the issues you wish to help resolve. 
 
 ## **Testing Links**
@@ -108,8 +115,8 @@ The following spreadsheet contains the test data, and the steps below detail how
 ## Login Credentials 
 To be able to test the front-end portals, you need to be able to log in to the Web applications. 
 For this, you need to have a user account with WSO2 Asgardeo, and the system administrator needs to add you to the application's user groups. 
-* To get login credentials, please contact Nipuna Marcus, over project's Slack channel. 
-* Nupuna Marcus plays the system administrator role for the time being. He will help you with setting up credentials.
+* To get login credentials, please contact Nipuna Marcus, on the project's Slack channel (see Communications section above).
+* Nipuna Marcus plays the system administrator role for the time being. He will help you with setting up credentials. If you are unable to get your credentials within 48 hours, please escalate this to Sherazad Hamit on the slack channel. 
 
 
 ## Scrum Meeting 
@@ -120,11 +127,12 @@ All scrum meeting notes can be found in the following Google document
 
 ### High-level internal timelines:
 * MVP release
-    * All issues closed by Monday 8 August 
-    * Historical data upload by Monday 8 August
-    * Business stakeholder demo Monday 8 August, 4.30PM
-    * Donor demos starting Wed 10 August
+    
+    * Historical data upload by Mon 8 August
+    * Donor demos commence Thu 11 August
     * MVP production handover - Pending 
+
+
 * Project Phase 2 
     * TBD 
 * [Overall Project Timelines](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
