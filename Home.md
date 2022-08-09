@@ -22,12 +22,8 @@ Both the systems are authenticated with WSO2 Asgardeo authentication. To access 
 The architecture is detailed on the [architecture page](https://github.com/LSFLK/MedicinesforLK/wiki/Architecture).
 
 # Volunteer Onboarding 
-
-Welcome to the MedicinesforLK wiki!
-
-Are you a new volunteer? Here are some useful links you can use to familiarize yourself with the project and start contributing right away:
-
-
+Are you a new volunteer? 
+Here are some useful tips and links you can use to familiarize yourself with the project and start contributing right away:
 
 ### _Notes to volunteer team:_
 
