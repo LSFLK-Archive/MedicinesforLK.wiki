@@ -10,6 +10,7 @@ The APIs are deployed and managed using the [WSO2 Chero platform](https://wso2.c
 The platform security and authentication are based on [WSO2 Asgardeo platform]( https://wso2.com/asgardeo/).
 Front-end applications are built using [React](https://reactjs.org/).
 The database is MySQL. 
+Vercel is used for hosting and deployment of front-end applications. 
 
 ## Architecture Overview
 ELIXIR software platform uses a relational database for data persistence. 
@@ -87,36 +88,46 @@ Following are the staging test links for the two front-end portals.
 * Admin Portal: https://admin-portal-medicinesfor-lk.vercel.app/
     * Username: nipunamarcus2@gmail.com
     * Password: liveSession10
-* For any issues, bugs, enhancements, or suggestions, please create new issues at https://github.com/LSFLK/MedicinesforLK/issues
+### * For any issues, bugs, enhancements, or suggestions, please create new issues at https://github.com/LSFLK/MedicinesforLK/issues
+
+## Application Test Data
+The hospital medical supplies needs are uploaded to the system in CSV format. 
+Similarly, supplier quotations are also uploaded to the system in CSV format. 
+The following spreadsheet contains the test data, and the steps below detail how to generate the CSV files. 
 * [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/spreadsheets/d/1qRcb_oSRGlNrPL9UsHbeQ1dDkSLWlTtE80m374fQZLg/edit?pli=1#gid=1768314824)
 
+### Steps to obtain the Needs and Supplier Quotation CSV files for testing
+* **Needs CSV** 
+    * Enter data into the Raw Needs tab of Spreadsheet for Needs and Supplier Quotations, which automatically updates the Master Needs tab. 
+    * Download the Master Needs tab as a .csv file
+* **Supplier Quotation CSV**
+    * Download the Quotation Request tab of Spreadsheet for Needs and Supplier Quotation as a .xls file (spreadsheet), and ask the Supplier to fill this downloaded spreadsheet. 
+    * Copy and Paste from the spreadsheet into the Supply Quotation tab of Spreadsheet for Needs and Supplier Quotation. 
+    * Download the Supply Quotation tab of Spreadsheet for Needs and Supplier Quotation as a .csv file 
 
-**Steps to obtain the Needs and Supplier Quotation CSV files. **
-
-       **Needs CSV** 
-       Enter data into the Raw Needs tab, which automatically updates the Master Needs tab. 
-       Download the Master Needs .csv file
-
-       **Supplier Quotation CSV**
-       Download the Quotation Request tab as a .xls file (spreadsheet), and ask the Supplier to fill this in. 
-       Copy and Paste from the spreadsheet into the Supply Quotation tab. 
-       Download the Supply Quotation tab data as a .csv file 
-
-* To get login credentials, please contact Nipuna Marcus who will help you with this. 
+## Login Credentials 
+To be able to test the front-end portals, you need to be able to log in to the Web applications. 
+For this, you need to have a user account with WSO2 Asgardeo, and the system administrator needs to add you to the application's user groups. 
+* To get login credentials, please contact Nipuna Marcus, over project's Slack channel. 
+* Nupuna Marcus plays the system administrator role for the time being. He will help you with setting up credentials.
 
 
-## Scrum Meeting Notes
+## Scrum Meeting 
+The team meets everyday at 6.00 pm SL time over Google Meet. 
+Please contact Sherazad Hamit, who plays the Scrim Master/PM role for the project and she will add you to the meeting invite. 
+All scrum meeting notes can be found in the following Google document 
 * https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
 
-### High level internal timelines:
-* All issues closed by Monday 8 August 
-* Historical data upload by Monday 8 August
-* Business stakeholder demo Monday 8 August, 4.30PM
-* Donor demos starting Wed 10 August
-
-  
-[Overall Project Timelines](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
-
+### High-level internal timelines:
+* MVP release
+    * All issues closed by Monday 8 August 
+    * Historical data upload by Monday 8 August
+    * Business stakeholder demo Monday 8 August, 4.30PM
+    * Donor demos starting Wed 10 August
+    * MVP production handover - Pending 
+* Project Phase 2 
+    * TBD 
+* [Overall Project Timelines](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
 
 ## Documentation 
 
@@ -130,6 +141,3 @@ Following are the staging test links for the two front-end portals.
 * [Database Schema](https://github.com/LSFLK/MedicinesforLK-AdminAPI/blob/0fd7487851fb34e384f371e857b2689ce9573ffa/mysql-scripts/creation-ddl.sql )
 * [Initial Technical Diagrams ](https://www.spec.online/) > Project Shakthi (no longer updated, used).
 
-Other technologies:
-* WSO2 Asgardeo for authentication
-* Vercel for hosting/deployment
