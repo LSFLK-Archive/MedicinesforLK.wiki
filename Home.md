@@ -121,7 +121,7 @@ For this, you need to have a user account with WSO2 Asgardeo, and the system adm
 
 ## Scrum Meeting 
 The team meets everyday at 6.00 pm SL time over Google Meet. 
-Please contact Sherazad Hamit, who plays the Scrim Master/PM role for the project and she will add you to the meeting invite. 
+Please contact Sherazad Hamit, who plays the Scrum Master/PM role for the project and she will add you to the meeting invite. 
 All scrum meeting notes can be found in the following Google document 
 * https://docs.google.com/document/d/1VkueFsBJTPBadynX6kY4_RTgfT2NCVVTcCdurOF_bfU/edit#heading=h.q84p91t57td5)
 
