@@ -57,36 +57,37 @@ The software platform code is organized into three repos listed below.
 * https://github.com/LSFLK/MedicinesforLK/ 
     * **Important Note**: We log all front-end and back-end issues/bugs ONLY in this repo. This is done to help ensure smooth communication and collaboration within the team. 
     * This repo has the code for the front-end applications 
-    * Both the Donor Portal and Admin Portal reside here. 
+    * Both the Donor Portal and Admin Portal implementations reside here. 
     * Please have a look at the repo README for more details. 
 * https://github.com/LSFLK/MedicinesforLK-DonorAPI/ 
     * This repo consists of the code for the back-end Donor API 
 * https://github.com/LSFLK/MedicinesforLK-AdminAPI/ 
     * This repo consists of the code for the back-end Admin API 
 
-FAQs
-* You don't need to set up the backend for FE work. We're using a hosted backend.
-
-* For frontends, You should change sign-in redirection URLs on `src/config.json` file on both react apps. Change line 4 and 5 it as follows:
+## Answers for FAQs
+* You don't need to set up the back-end for running and testing the front-end locally. The front-end implementations, by default, are using the cloud-hosted staging backend endpoints.
+* For frontends, You should change sign-in redirection URLs on `src/config.json` file on both react apps. Change lines 4 and 5 as follows:
 > "signInRedirectURL": "http://localhost:3000/",
-
 > "signOutRedirectURL": "http://localhost:3000/",
 
 ## **Production Environment:**
-* https://admin.elixir.redcross.lk/
-* https://elixir.redcross.lk/
+* Admin Portal: https://admin.elixir.redcross.lk/
+* Donor Portal: https://elixir.redcross.lk/
 
 ## **Issues:**
 * Issues are logged only in the https://github.com/LSFLK/MedicinesforLK/ repo. 
-* Newcomers: look for the 'good first issue' label, or find an unassigned issue, and request permission to work on this issue by typing in the comments box. A member of the team will respond and assign you to the issue. 
-* Volunteers who have contributed for multiple cycles: Please self-assign to issues. 
+* Newcomers: Please look for the 'good first issue' label, or find an unassigned issue. Then, before you start working on the issue, please request the issue to be assigned to you. This can be done by adding a comment to the issue. A team member will then respond and assign you to the issue. 
+* Volunteers who have contributed for multiple cycles: Please self-assign the issues you wish to help resolve. 
 
 ## **Testing Links**
-* https://donor-portal-medicinesfor-lk.vercel.app/
-* https://admin-portal-medicinesfor-lk.vercel.app/
+If you are new to the project, you may help test the application's portals to start with. 
+This will help you get familiar with the business logic of the application. 
+Following are the staging test links for the two front-end portals. 
+* Donor Portal: https://donor-portal-medicinesfor-lk.vercel.app/
+* Admin Portal: https://admin-portal-medicinesfor-lk.vercel.app/
     * Username: nipunamarcus2@gmail.com
     * Password: liveSession10
-
+* For any issues, bugs, enhancements, or suggestions, please create new issues at https://github.com/LSFLK/MedicinesforLK/issues
 * [Spreadsheet for Needs and Supplier Quotations ](https://docs.google.com/spreadsheets/d/1qRcb_oSRGlNrPL9UsHbeQ1dDkSLWlTtE80m374fQZLg/edit?pli=1#gid=1768314824)
 
 
