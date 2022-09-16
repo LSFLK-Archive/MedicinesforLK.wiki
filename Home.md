@@ -91,8 +91,8 @@ The software platform code is organized into three repos listed below.
 If you are new to the project, you may help test the application's portals to start with. 
 This will help you get familiar with the business logic of the application. 
 Following are the staging test links for the two front-end portals. 
-* Donor Portal: https://donor-portal-medicinesfor-lk.vercel.app/
-* Admin Portal: https://admin-portal-medicinesfor-lk.vercel.app/
+* Donor Portal: https://donor-portal-git-development-medicinesfor-lk.vercel.app/
+* Admin Portal: https://admin-portal-git-development-medicinesfor-lk.vercel.app/
     * Username: nipunamarcus2@gmail.com
     * Password: liveSession10
 ### * For any issues, bugs, enhancements, or suggestions, please create new issues at https://github.com/LSFLK/MedicinesforLK/issues
