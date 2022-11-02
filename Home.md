@@ -41,20 +41,16 @@ _* Please check the [Volunteer Onboarding Checklist ](https://github.com/LSFLK/M
 ## **Volunteers**
 
 Leads:
-- Jayasanka (FE/Admin Portal) 
 - Dinuka (FE/Website)
 - Anjula (FE/Donor Portal)
-- Nipuna Marcus (FE/Devops) 
 - Manu (BE)
-- Amila (BE)
-- Anupama (BE)
 
 Senior Resources
+- Sherazad (onboarding)
 - Arosha
 - Samisa 
 - Srinath 
 - Sanjiva 
-
 
 [List of Volunteers](https://docs.google.com/spreadsheets/d/1qkSjak9Ul4HiBJ2rGx5OimvoI9SVPvCSugCjOSDxe-8/edit#gid=1885991677)
 
@@ -84,7 +80,7 @@ The software platform code is organized into three repos listed below.
 
 ## **Issues:**
 * Issues are logged only in the https://github.com/LSFLK/MedicinesforLK/ repo. 
-* Newcomers : Please look for the 'good first issue' label, or find an unassigned issue. You will require repo access prior to this. Please reach out to one of the FE/BE leads listed above in the Volunteers section to get access. We will need your Github profile name and the email address associated with your Git profile. 
+* Newcomers : Please look for the 'good first issue' label, or find an unassigned issue. You will require repo access prior to this. Please reach out to one of the FE/BE leads or onboarding resources listed above in the Volunteers section via Slack to get access. We will need your Github profile name and the email address associated with your Git profile to get started. 
 * Volunteers who have contributed for multiple cycles: Please self-assign the issues you wish to help resolve. 
 
 ## **Testing Links**
@@ -106,17 +102,20 @@ The following spreadsheet contains the test data, and the steps below detail how
 ### Steps to obtain the Needs and Supplier Quotation CSV files for testing
 * **Needs CSV** 
     * Enter data into the Raw Needs tab of Spreadsheet for Needs and Supplier Quotations, which automatically updates the Master Needs tab. 
-    * Download the Master Needs tab as a .csv file
-* **Supplier Quotation CSV**
-    * Download the Quotation Request tab of Spreadsheet for Needs and Supplier Quotation as a .xls file (spreadsheet), and ask the Supplier to fill this downloaded spreadsheet. 
+    * Download the Master Needs tab as a .csv file and use the upload function of the Needs tab of the admin portal
+* **Supply Quotation CSV**
+    * Down the Quotation Request tab of Spreadsheet for Needs and Supplier Quotation as a .xls file (spreadsheet) and ask the Supplier to fill in the information as appropriate, and return it to the Red Cross team at elixir@redcross.lk.
     * Copy and Paste from the spreadsheet into the Supply Quotation tab of Spreadsheet for Needs and Supplier Quotation. 
-    * Download the Supply Quotation tab of Spreadsheet for Needs and Supplier Quotation as a .csv file 
+    * Download the Supply Quotation tab of Spreadsheet for Needs and Supplier Quotation as a .csv file, and use the upload function of the Quotations tab of the admin portal
+* **Supplier CSV**
+    * Download the Supplier tab of Spreadsheet for Needs and Supplier Quotation as a .csv file, and use the upload function of the Suppliers tab of the admin portal.
+
 
 ## Login Credentials 
 To be able to test the front-end portals, you need to be able to log in to the Web applications. 
 For this, you need to have a user account with WSO2 Asgardeo, and the system administrator needs to add you to the application's user groups. 
-* To get login credentials, please contact Nipuna Marcus, on the project's Slack channel (see Communications section above).
-* Nipuna Marcus plays the system administrator role for the time being. He will help you with setting up credentials. If you are unable to get your credentials within 48 hours, please escalate this to Sherazad Hamit on the slack channel. 
+* To get login credentials, please contact Sherazad Hamit or Manuranga Perera, on the project's Slack channel (see Communications section above).
+
 
 
 ## Scrum Meeting 
@@ -128,16 +127,11 @@ All scrum meeting notes can be found in the following Google document
 ### High-level internal timelines:
 * MVP release
     
-    * Historical data upload by Mon 8 August
-    * Donor demos commence Thu 11 August
-    * MVP production handover - Pending 
+    * Phase 1: MVP Launch - Oct 19, 2022 
+    * Support PR efforts of SLRCS & complete minor issues to enhance user experience: Oct 19 - Nov 21,2022
+    * Phase 2 Commences: Nov 21, 2022
 
-
-* Project Phase 2 
-    * TBD 
-* [Overall Project Timelines](https://docs.google.com/spreadsheets/d/1SZG-J-yNCrloI8KHMk_gofTHL3gfZ1WykilalQ5Si6M/edit#gid=1639931432)
-
-## Documentation 
+## Documentation  
 
 ### Frontend (React.js)
 * [UI Wireframes](https://balsamiq.cloud/slsotyk/pjxoj7v/r1E45 ) 
